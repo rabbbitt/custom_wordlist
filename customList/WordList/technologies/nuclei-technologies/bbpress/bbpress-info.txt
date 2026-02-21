@@ -1,0 +1,2 @@
+/
+/wp-content/plugins/bbpress/templates/default/extras/single-forum.php

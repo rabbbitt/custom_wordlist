@@ -1,0 +1,3 @@
+/
+/wsman
+/Remote/logon

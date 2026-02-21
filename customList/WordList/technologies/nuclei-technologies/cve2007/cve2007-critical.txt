@@ -1,0 +1,2 @@
+/login.action
+/cgi-bin/masterCGI?ping=nomip&user=;id;

@@ -1,0 +1,8 @@
+/cucm-uds/users
+/{{dir}}/
+/{{webroot}}/{{file}}%3F
+/{{webroot}}/{{file}}%3Faaaaaaaaaaaaaaaaaaaaaa.php
+/{{author}}
+/webservices/rest.php?loginop=do_reset_pwd&auth_user=doesnotexist
+/accounts/?q=a&n=10
+/accounts/?suggest&q=a&n=10

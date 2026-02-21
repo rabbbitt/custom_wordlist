@@ -1,0 +1,16 @@
+/settings
+/secure/SetupMode!default.jspa
+/install/
+/install/index.php
+/install/install.php
+/sabnzbd/wizard/
+/wizard/
+/setup
+/wizardset.htm
+/easy_setup.htm
+/api/system/options/core.email
+/install
+/install/index.html
+/common/setup.php
+/installer/
+/installer/index.php?_step=2

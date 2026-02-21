@@ -1,0 +1,15 @@
+/components/statestore
+/overview
+/controlplane
+/#!/printer/Prusa_I3/print
+/#/dashboards
+/?app=config
+/dashboard
+/api/search?type=dash-db
+/api/dashboards/home
+/api/org
+/api/users
+/api/datasources
+/api/frontend/settings
+/api/me
+/settings/general

@@ -1,0 +1,10 @@
+/admin/setup-wizard
+/wizard.htm
+/wp-admin/setup-config.php?step=1
+/web/admin/setup
+/graph
+/classic/graph
+/setup
+/bitrixsetup.php
+/wizardset.htm
+/easy_setup.htm

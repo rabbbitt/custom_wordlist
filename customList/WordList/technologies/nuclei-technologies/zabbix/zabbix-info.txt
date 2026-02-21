@@ -1,0 +1,6 @@
+/zabbix/
+/
+/index.php
+/api_jsonrpc.php
+/favicon.ico
+/images/general/zabbix.ico

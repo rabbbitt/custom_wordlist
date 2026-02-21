@@ -1,0 +1,2 @@
+/wp-content/themes/doccure/style.css
+/wp-content/plugins/doccure/readme.txt

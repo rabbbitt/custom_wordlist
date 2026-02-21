@@ -1,0 +1,3 @@
+/sse
+/mcp/
+/dev-ui/

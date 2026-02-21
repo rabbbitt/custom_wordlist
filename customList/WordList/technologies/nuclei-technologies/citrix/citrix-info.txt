@@ -1,0 +1,8 @@
+/logon/LogonPoint/index.html
+/logon/LogonPoint/custom.html
+/vpn/index.html
+/js/app/init.js
+/logon/LogonPoint/tmindex.html
+/Authentication/Login
+/zdm/login_xdm_uc.jsp
+/logon/LogonPoint/receiver/images/common/icon_vpn.ico

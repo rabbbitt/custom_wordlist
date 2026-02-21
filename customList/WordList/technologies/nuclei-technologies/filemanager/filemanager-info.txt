@@ -1,0 +1,6 @@
+/kfm/index.php
+/laravel-filemanager?type=Files
+/index.php
+/Login
+/tinyfilemanager.php
+/tiny/tinyfilemanager.php

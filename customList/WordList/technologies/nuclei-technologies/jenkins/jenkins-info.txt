@@ -1,0 +1,5 @@
+/api/xml
+/asynchPeople/
+/whoAmI/
+/login
+/asynchPeople/api/json

@@ -1,0 +1,2 @@
+/cfg/login
+/web/login.shtml

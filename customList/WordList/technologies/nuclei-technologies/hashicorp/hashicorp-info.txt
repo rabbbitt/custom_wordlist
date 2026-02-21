@@ -1,0 +1,9 @@
+/ui/vault/auth
+/v1/agent/self
+/ui/
+/session
+/v1/sys/health
+/ui/auth
+/v1/sys/health?help=1
+/ui/vault/auth?with=oidc%2F
+/v1/sys/seal-status

@@ -1,0 +1,8 @@
+/api/v1/status/config
+/graph
+/api/v1/status/flags
+/api/v1/targets
+/prometheus/graph
+/
+/metrics
+/api/metrics

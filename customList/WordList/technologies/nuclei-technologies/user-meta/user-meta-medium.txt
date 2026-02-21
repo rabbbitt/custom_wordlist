@@ -1,0 +1,2 @@
+/wp-content/plugins/user-meta/readme.txt
+/wp-content/plugins/user-meta/views/debug.php

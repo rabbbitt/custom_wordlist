@@ -1,0 +1,9 @@
+/wp-json/anycomment/v1/auth/wordpress?redirect=https://example.com
+/wp-json/anycomment/v1/auth/wordpress?redirect=https://interact.sh
+/redirect?url={{RedirectURL}}
+/redir?target={{RedirectURL}}
+/out?link={{RedirectURL}}
+/go?to={{RedirectURL}}
+{{params}}
+/%2f%5c%2foast.pro%2f..
+/html/common/forward_jsp.jsp?FORWARD_URL=http://oast.me%EF%BF%BD@localhost

@@ -1,0 +1,9 @@
+/new/newhttp://interact.sh
+/new/newhttp://example.com
+/metrics
+/api/metrics
+/service-discovery
+/prometheus
+/prometheus/prometheus
+/api/datasources/proxy/1/api/v1/query?query=114*514
+/probe?target={{interactsh-url}}&module=http_2xx

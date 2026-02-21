@@ -1,0 +1,6 @@
+/en-US/account/login
+/en-US/static/img/favicon.ico
+/login?next=/
+/
+/services/collector/health
+/en-US/splunkd/__raw/services/server/info

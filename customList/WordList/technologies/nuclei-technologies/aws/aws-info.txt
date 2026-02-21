@@ -1,0 +1,7 @@
+/v1/metadata
+/v1/tasks
+/_dashboards/app/login
+/%c0
+/?torrent
+/*;jsessionid=*
+/no_op;jsessionid=*

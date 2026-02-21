@@ -1,0 +1,9 @@
+/swagger.json
+/api-docs
+/openapi.json
+/docs
+/api
+{{current_endpoint}}
+{{current_endpoint}}?id=1&test=value
+{{current_endpoint}}?limit=9999&offset=-1
+{{current_endpoint}}?format=json&debug=1

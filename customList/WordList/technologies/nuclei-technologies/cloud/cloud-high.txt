@@ -1,0 +1,13 @@
+/parameters.yml
+/app/config/parameters.yml
+/parameters.yml.dist
+/app/config/parameters.yml.dist
+/secrets.yml
+/config/secrets.yml
+/test/config/secrets.yml
+/redmine/config/secrets.yml
+/wp-content/plugins/cloud/readme.txt
+/ovh-backups.json
+/config/ovh-backups.json
+/backup/ovh-backups.json
+/storage/ovh-backups.json

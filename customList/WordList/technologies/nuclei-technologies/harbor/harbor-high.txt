@@ -1,0 +1,2 @@
+/api/v2.0/search?q=/
+/api/v2.0/users/current

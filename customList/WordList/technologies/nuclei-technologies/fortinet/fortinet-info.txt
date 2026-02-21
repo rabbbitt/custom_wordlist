@@ -1,0 +1,15 @@
+/ui/#navigate/Login
+/m/
+/remote/login
+/p/login/
+/WelcomeActions.jsp?action=ajaxGetWelcomeViewInfo
+/login
+/login?redir=/ng
+/auth/login
+/index.html
+/gui/login
+/api/v1
+/signin
+/wlm/login?next=/wlm
+/admin/
+/phoenix/login.html

@@ -1,0 +1,2 @@
+/wp-content/plugins/customify/readme.txt
+/wp-content/themes/customify/style.css

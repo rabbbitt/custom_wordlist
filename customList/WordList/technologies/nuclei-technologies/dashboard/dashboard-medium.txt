@@ -1,0 +1,13 @@
+/containers/
+/api/stats
+/horizon/api/stats
+/#dashboard
+/transmission/web/
+/slurm/
+/devices.php
+/dashboard
+/dashboard/
+/lightstreamer/dashboard/
+/opennms/index.jsp
+/opennms/dashboard.jsp
+/opennms/

@@ -1,0 +1,4 @@
+/actuator
+/favicon.ico
+/actuator/favicon.ico
+/actuator%72

@@ -1,0 +1,16 @@
+/config.php
+/config/config.php
+/include/config.php
+/includes/config.php
+/api/v1/user/save?ID=&Username={{user}}&Role=管理员&Enable=true
+/device/config
+/js/../.htpasswd
+/home/000~ROOT~000/etc/passwd
+/000~ROOT~000/etc/passwd
+/OLDS/home/000~ROOT~000/etc/passwd
+/app/webroot/files/kcfinder/files/home/000~ROOT~000/etc/passwd
+/actpt_5g.data
+/controlloLogin.js
+/js/log.js
+/api/v1/collections?tenant=default_tenant&database=default_database
+/api/v2/tenants/default_tenant/databases/default_database/collections

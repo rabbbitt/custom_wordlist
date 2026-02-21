@@ -1,0 +1,4 @@
+/login
+/api/theme/themeConfiguration
+/en-US/account/login
+/webui/

@@ -1,0 +1,7 @@
+/h2-console/login.jsp
+/login.jsp
+/#/admin/dashboard
+/FrontController
+/ui/login
+/admin_ui/mas/ent/login.html
+/

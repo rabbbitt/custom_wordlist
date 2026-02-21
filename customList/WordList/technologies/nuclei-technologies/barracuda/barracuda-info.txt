@@ -1,0 +1,2 @@
+/default/showLogon.do
+/cgi-mod/index.cgi

@@ -1,0 +1,17 @@
+/glpi/
+/glpi2/
+/
+/php-fpm.conf
+/proxy
+/phpcs.xml
+/phpldapadmin
+/htdocs/index.php
+/.phpspec.yml
+/phpspec.yml
+/dashboard/
+/composer
+/phpmyadmin/doc/html/index.html
+/doc/html/index.html
+/graphql
+/api/graphql
+/query

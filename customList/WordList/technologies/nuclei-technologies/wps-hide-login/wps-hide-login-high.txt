@@ -1,0 +1,2 @@
+/wp-content/plugins/wps-hide-login/readme.txt
+/wp-login.php?SECUPRESSaction=confirmaction

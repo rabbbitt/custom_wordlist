@@ -1,0 +1,8 @@
+/
+/v1/submissions
+:4040/jobs/?\
+:4040/jobs/
+/jobs/
+/jobs/?\
+/api/v1/applications
+/environment/

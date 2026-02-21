@@ -1,0 +1,2 @@
+/wp-content/plugins/chatbot/readme.txt
+/file=https://interact.sh
